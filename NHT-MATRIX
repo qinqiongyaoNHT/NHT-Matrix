@@ -1,0 +1,6 @@
+%This is a simple Matlab code for computing the Matrix For student learning
+%numerical heat transfer
+A = [-1.55,0.45,0,0,0;0.55,-1,0.45,0,0;0,0.55,-1,0.45,0;0,0,0.55,-1,0.45;0,0,0,0.55,-1.45];
+b = [-1.1;0;0;0;0];
+x = A \ b;  % 求解 Ax = b
+disp(x);
